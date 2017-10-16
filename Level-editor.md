@@ -50,3 +50,11 @@ Use the upper toolbar to perform file operations or open the Tools window.
 ## Tools window
 
 ![Tools window](http://nwg.pl/eist/wiki/tools.png)
+
+- _Exit editor_ - closes the Level editor;
+- _Delete user level_ - deletes a selected user-defined level;
+- _Clear user levels_ - deletes all user-defined levels;
+- _Import user levels_ - imports a set from an external .zip file;
+- _Export user levels_ - exports all user-defined levels to an external .zip file;
+- _Name your levels_ - adds a custom name to your set;
+- _Upload a bitmap_ - imports a .png file to the editor; you must obey the [[naming rules|Level-editor#file-names]]
