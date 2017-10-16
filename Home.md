@@ -9,3 +9,7 @@ You need to pick up all artifacts (various animated objects) for the exit to ope
 The level score depends on how many turns did Eist take to complete the level. The video linked below demonstrates how to complete the level 1 in the easiest (not the fastest) way.
 
 [Level 1 for beginners](https://www.youtube.com/watch?v=UICfGfGTH0Y)
+
+## Game controls
+
+![Game objects](http://nwg.pl/eist/wiki/game_controls.png)
