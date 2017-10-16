@@ -1,6 +1,8 @@
 # Eist returns - arcade-puzzle game
 Carry Eist through the boards, placing arrows on his way to indicate the direction. Descent from the path will make him fall down. Before you touch the board, and put Eist in movement, plan the game carefully. You will have no time to think later.
 
+![Level 11](http://nwg.pl/eist/wiki/l11.png)
+
 ## How to play
 You need to pick up all artifacts (various animated objects) for the exit to open. Along the way you will meet doors: you need a key to open each one. Use the ladder to cross gaps in the path. It can only be set in designated places. Touch the ladder to pick it up and set it where you need. On some boards you will also meet teleports: they move Eist to each another. Remember: the movement direction stays the same.
 
