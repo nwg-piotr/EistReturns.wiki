@@ -1,2 +1,2 @@
 * [[Home|]]
-* [[How to play|wiki#How-to-play]]
+* [[How to play|wiki#how-to-play]]
