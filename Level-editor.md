@@ -43,4 +43,6 @@ Use the upper toolbar to perform file operations or open the Tools window.
 - _Save editor state_ - save the changes you made to the board; this will also be done before testing the level;
 - _Open user level_ - opens a previously saved, user-defined level;
 - _Save as user level_ - saves current editor content as a selected user level;
-- _Tools_ - displays the Tools window.
+- _Tools_ - displays the...
+
+## Tools window
