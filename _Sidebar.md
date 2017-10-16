@@ -3,4 +3,4 @@
   * [[Game controls|Home#game-controls]]
   * [[Settings window|Home#settings-window]]
 * [[Level-editor|]]
-* [[File system|Level-editor#file-system]]
+  * [[File system|Level-editor#file-system]]
