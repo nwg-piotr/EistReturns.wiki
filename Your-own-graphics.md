@@ -8,3 +8,5 @@ Another thing to remember: Eist starts falling down as soon, as a black pixel is
 
 ![Artifact](http://nwg.pl/eist/wiki/board.png)
 
+If it comes to the path background: you can draw here whatever you want, but use of repeatable tiles contributes to better graphics performance.
+
