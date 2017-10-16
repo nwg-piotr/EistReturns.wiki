@@ -18,3 +18,5 @@ If you have not yet defined own levels, you'll only see the `editor-data` folder
 - ornament.png - ornament animation, 8 frames side-by-side.
 
 Please find example source images [here](https://github.com/nwg-piotr/EistReturns/tree/master/samples). Draw your own stuff and export to .png format.
+
+You don't have to care about the .dat files. They're all maintained by the editor.
