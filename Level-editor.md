@@ -1,4 +1,4 @@
-# File system
+## File system
 
 The level editor allows to redefine each of the 40 levels. You can replace them all or just modify selected levels. You sets may be exported / imported as .zip files.
 
@@ -22,3 +22,9 @@ If you have not yet defined own levels, you'll only see the `editor-data` folder
 Please find example source images [here](https://github.com/nwg-piotr/EistReturns/tree/master/samples). Draw your own stuff and export to .png format.
 
 You don't have to care about the .dat files. They're all maintained by the editor.
+
+## Editing levels
+
+What you see in the editor, represent the content of the `/home/user/.EistReturns/level/editor-data` folder.
+
+![Level editor](http://nwg.pl/eist/wiki/editor.png)
