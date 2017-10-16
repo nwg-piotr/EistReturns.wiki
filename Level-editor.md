@@ -35,7 +35,7 @@ What you see in the editor, represent the content of the `/home/user/.EistReturn
 
 ![Level editor](http://nwg.pl/eist/wiki/editor1.png)
 
-Use game objects icons to displace them on the board. Watch the hint below for object-specific hints.
+Use game objects icons to displace them on the board. Watch the hint below for object-specific tops.
 
 Use the menu (bottom-right) button to enter testing mode.
 
