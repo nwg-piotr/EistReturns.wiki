@@ -4,3 +4,4 @@
   * [[Settings window|Home#settings-window]]
 * [[Level-editor|]]
   * [[File system|Level-editor#file-system]]
+  * [[Editing levels|Level-editor#editing-levels]]
