@@ -8,16 +8,16 @@ All the user-defined data are stored in the `/Home/user/.EistReturns` hidden fol
 
 If you have not yet defined own levels, you'll only see the `editor-data` folder here. It'll contain sample data copied from the built-in Level 3. While using the Level editor you don't necessarily need to deal with the `.EistReturns` folder, however you may want to delete it to bring the game to out-of-the-box state. You should also know the files naming rules in case you want to replace some graphics with your own pictures. Each level must contain pictures as below:
 
-- amulet.png - artifact animation, 8 frames side-by-side;
-- board.png - the game board bitmap;
-- door_h.png - door bitmap, horizontal;
-- door_v.png - door bitmap, vertical;
-- exit_closed.png - exit bitmap, closed;
-- exit_open.png - exit bitmap, open;
-- key.png - key bitmap;
-- ladder_h.png - ladder bitmap, horizontal;
-- ladder_v.png - ladder bitmap, vertical;
-- ornament.png - ornament animation, 8 frames side-by-side.
+- _amulet.png_ - artifact animation, 8 frames side-by-side;
+- _board.png_ - the game board bitmap;
+- _door_h.png_ - door bitmap, horizontal;
+- _door_v.png_ - door bitmap, vertical;
+- _exit_closed.png_ - exit bitmap, closed;
+- _exit_open.png_ - exit bitmap, open;
+- _key.png_ - key bitmap;
+- _ladder_h.png_ - ladder bitmap, horizontal;
+- _ladder_v.png_ - ladder bitmap, vertical;
+- _ornament.png_ - ornament animation, 8 frames side-by-side.
 
 Please find example source images [here](https://github.com/nwg-piotr/EistReturns/tree/master/samples). Draw your own stuff and export to .png format.
 
@@ -39,8 +39,8 @@ Use the menu (bottom-right) button to enter testing mode.
 
 Use the upper toolbar to perform file operations or open the Tools window.
 
-- Import built-in level - copies a selected default level to the Level editor;
-- Save editor state - save the changes you made to the board; this will also be done before testing the level;
-- Open user level - opens a previously saved, user-defined level;
-- Save as user level - saves current editor content as a selected user level;
-- Tools - displays the Tools window.
+- _Import built-in level_ - copies a selected default level to the Level editor;
+- _Save editor state_ - save the changes you made to the board; this will also be done before testing the level;
+- _Open user level_ - opens a previously saved, user-defined level;
+- _Save as user level_ - saves current editor content as a selected user level;
+- _Tools_ - displays the Tools window.
