@@ -57,4 +57,5 @@ Use the upper toolbar to perform file operations or open the Tools window.
 - _Import user levels_ - imports a set from an external .zip file;
 - _Export user levels_ - exports all user-defined levels to an external .zip file;
 - _Name your levels_ - adds a custom name to your set;
-- _Upload a bitmap_ - imports a .png file to the editor; you must obey the [[naming rules|Level-editor#file-names]]
+- _Upload a bitmap_ - imports a .png file to the editor; you must obey the [[naming rules|Level-editor#file-names]], or the file will stay invisible to the editor;
+- _Close_ - closes the Tools window.
