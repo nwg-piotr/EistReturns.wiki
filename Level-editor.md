@@ -4,4 +4,17 @@ All the user-defined data are stored in the `/Home/user/.EistReturns` hidden fol
 
 ![User folder](http://nwg.pl/eist/wiki/user_folder.png)
 
-If you have not yet defined own levels, you'll only see the `editor-data` folder here. It'll contain sample data copied from the built-in Level 3. While using the Level editor you don't have to deal with the `.EistReturns` folder at all, however you may want to delete it to bring the game to out-of-the-box state.
+If you have not yet defined own levels, you'll only see the `editor-data` folder here. It'll contain sample data copied from the built-in Level 3. While using the Level editor you don't necessarily need to deal with the `.EistReturns` folder, however you may want to delete it to bring the game to out-of-the-box state. You should also know the files naming rules in case you want to replace some graphics with your own pictures. Each level must contain pictures as below:
+
+- amulet.png - artifact animation, 8 frames side-by-side;
+- board.png - the game board bitmap;
+- door_h.png - door bitmap, horizontal;
+- door_v.png - door bitmap, vertical;
+- exit_closed.png - exit bitmap, closed;
+- exit_open.png - exit bitmap, open;
+- key.png - key bitmap;
+- ladder_h.png - ladder bitmap, horizontal;
+- ladder_v.png - ladder bitmap, vertical;
+- ornament.png - ornament animation, 8 frames side-by-side.
+
+Please find example source images [here](https://github.com/nwg-piotr/EistReturns/tree/master/samples). Draw your own stuff and export to .png format.
