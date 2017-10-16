@@ -25,3 +25,5 @@ The menu button pressed while playing a level brings you back to the intro scree
 - _Import user levels_ - imports user-defined set of levels from external .zip file;
 - _Restore default levels_ - clears user-defined levels, as well imported as self-developed;
 - _Close_ - closes the settings window.
+
+**Note:** the _Import user levels_ and _Restore default levels_ buttons will clear saved scores.
