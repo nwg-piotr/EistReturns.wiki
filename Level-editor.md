@@ -8,6 +8,8 @@ All the user-defined data are stored in the `/Home/user/.EistReturns` hidden fol
 
 If you have not yet defined own levels, you'll only see the `editor-data` folder here. It'll contain sample data copied from the built-in Level 3. While using the Level editor you don't necessarily need to deal with the `.EistReturns` folder, however you may want to delete it to bring the game to out-of-the-box state. You should also know the files naming rules in case you want to replace some graphics with your own pictures. Each level must contain pictures as below:
 
+### File names
+
 - _amulet.png_ - artifact animation, 8 frames side-by-side;
 - _board.png_ - the game board bitmap;
 - _door_h.png_ - door bitmap, horizontal;
@@ -46,3 +48,5 @@ Use the upper toolbar to perform file operations or open the Tools window.
 - _Tools_ - displays the...
 
 ## Tools window
+
+![Tools window](http://nwg.pl/eist/wiki/tools.png)
