@@ -13,3 +13,13 @@ The level score depends on how many turns did Eist take to complete the level. T
 ## Game controls
 
 ![Game objects](http://nwg.pl/eist/wiki/game_controls.png)
+
+The menu pressed during playing the a level brings you back to the intro screen. Press again to open the Settings window.
+
+![Game settings](http://nwg.pl/eist/wiki/settings.png)
+
+- Exit game: closes the game;
+- Board dimensions: switches the game board size Small / Medium (default) / Full screen. You'll have to start the game again. This also affects the Level editor;
+- Import user levels: imports user-defined set of levels from external .zip file;
+- Restore default levels: clears user-defined levels, as well imported as self-developed;
+- Close: closes the settings window.
