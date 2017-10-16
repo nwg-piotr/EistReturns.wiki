@@ -1,0 +1,1 @@
+All the graphics in the game uses the .png format. Each object on each level (except for the Eist himself and teleports), may be replaced with some user-drawn graphics. 
