@@ -4,3 +4,7 @@ Pay attention to the fact, that each animated object in the game consists of 8 f
 
 ![Artifact](http://nwg.pl/eist/wiki/amulet.png)
 
+Another thing to remember: Eist starts falling down as soon, as a black pixel is detected below his center. Do not use another color than ARGB 255, 0, 0, 0 to fill out the empty space. Do not exceed the 1, 1 and 26, 17 points while drawing the path.
+
+![Artifact](http://nwg.pl/eist/wiki/board.png)
+
