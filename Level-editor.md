@@ -23,6 +23,10 @@ Please find example source images [here](https://github.com/nwg-piotr/EistReturn
 
 You don't have to care about the .dat files. They're all maintained by the editor.
 
+## User levels
+
+The Eist returns game has always 40 levels. As you open the game, it searches the user folder first. User-defined levels, if found, will override built-in levels. You don't have to define all the 40 levels. If the certain user level was not found, the game opens the default one of the same number.
+
 ## Editing levels
 
 What you see in the editor, represent the content of the `/home/user/.EistReturns/level/editor-data` folder.
@@ -33,7 +37,7 @@ Use game objects icons to displace them on the board. Watch the hint below for o
 
 Use the menu (bottom-right) button to enter testing mode.
 
-Use the upper toolbar to perform file operations or ope the Tools window.
+Use the upper toolbar to perform file operations or open the Tools window.
 
 - Import built-in level - copies a selected default level to the Level editor;
 - Save editor state - save the changes you made to the board; this will also be done before testing the level;
