@@ -14,7 +14,7 @@ The level score depends on how many turns did Eist take to complete the level. T
 
 ![Game objects](http://nwg.pl/eist/wiki/game_controls.png)
 
-The menu button pressed during playing a level brings you back to the intro screen. Press again to open the...
+The menu button pressed while playing a level brings you back to the intro screen. Press again to open the...
 
 ## Settings window
 
