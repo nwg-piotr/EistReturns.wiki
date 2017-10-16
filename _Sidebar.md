@@ -9,3 +9,4 @@
   * [[Tools window|Level-editor#tools-window]]
 * [[Your own graphics|]]
 * [[Soundtracks|]]
+* [[Troubleshooting|]]
