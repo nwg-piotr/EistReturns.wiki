@@ -27,4 +27,4 @@ You don't have to care about the .dat files. They're all maintained by the edito
 
 What you see in the editor, represent the content of the `/home/user/.EistReturns/level/editor-data` folder.
 
-![Level editor](http://nwg.pl/eist/wiki/editor.png)
+![Level editor](http://nwg.pl/eist/wiki/editor1.png)
