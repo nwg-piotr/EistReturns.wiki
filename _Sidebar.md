@@ -6,3 +6,4 @@
   * [[File system|Level-editor#file-system]]
   * [[User levels|Level-editor#user-levels]]
   * [[Editing levels|Level-editor#editing-levels]]
+  * [[Tools window|Level-editor#tools-window]]
