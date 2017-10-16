@@ -59,3 +59,5 @@ Use the upper toolbar to perform file operations or open the Tools window.
 - _Name your levels_ - adds a custom name to your set;
 - _Upload a bitmap_ - imports a .png file to the editor; you must obey the [[naming rules|Level-editor#file-names]], or the file will stay invisible to the editor;
 - _Close_ - closes the Tools window.
+
+**Note:** importing levels and clearing levels, as well here, as in the game, will clear current scores.
