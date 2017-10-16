@@ -27,7 +27,9 @@ You don't have to care about the .dat files. They're all maintained by the edito
 
 ## User levels
 
-The Eist returns game has always 40 levels. As you open the game, it searches the user folder first. User-defined levels, if found, will override built-in levels. You don't have to define all the 40 levels. If the certain user level was not found, the game opens the default one of the same number.
+The Eist returns game has always 40 levels(*). As you open the game, it searches the user folder first. User-defined levels, if found, will override built-in levels. You don't have to define all the 40 levels. If the certain user level was not found, the game opens the default one of the same number.
+
+_(*) While building your own version you can change the value [in the code](https://github.com/nwg-piotr/EistReturns/blob/30c0d185b56f0773574d29bb94bb4b10d23e061d/src/game/Utils.java#L77). However, if you want the number > 40, remember to add additional levels to `/resources/levels`._ 
 
 ## Editing levels
 
