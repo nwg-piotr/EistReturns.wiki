@@ -1,1 +1,1 @@
-The music comes from the original notation I had written in 1992 for the Atari version. It was re-written with LMMS. Use [Linux MultiMedia Studio](https://lmms.io) to open (available for both Linux and Windows).
+The music comes from the original notation I had written in 1992 for the Atari version. It was re-written with LMMS. Use [Linux MultiMedia Studio](https://lmms.io) to open (available for both Linux and Windows). You'll find source files in the [soundtracks folder](https://github.com/nwg-piotr/EistReturns/tree/master/soundtracks).
