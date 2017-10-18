@@ -20,12 +20,13 @@ The menu button pressed while playing a level brings you back to the intro scree
 
 ## Settings window
 
-![Game settings](http://nwg.pl/eist/wiki/settings.png)
+![Game settings](http://nwg.pl/eist/wiki/settings1.png)
 
 - _Exit game_ - closes the game;
 - _Board dimensions_ - switches the game board size Small / Medium (default) / Full screen. You'll have to start the game again. This also affects the [[Level editor|Level-editor]];
 - _Import user levels_ - imports user-defined set of levels from external .zip file;
 - _Restore default levels_ - clears user-defined levels, as well imported as self-developed;
+- _High scores_ - display results saved for each level;
 - _Close_ - closes the settings window.
 
 **Note:** the _Import user levels_ and _Restore default levels_ buttons will clear saved scores.
