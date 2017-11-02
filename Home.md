@@ -24,9 +24,12 @@ The menu button pressed while playing a level brings you back to the intro scree
 
 - _Exit game_ - closes the game;
 - _Board dimensions_ - switches the game board size Small / Medium (default) / Full screen. You'll have to start the game again. This also affects the [[Level editor|Level-editor]];
+- _Reset the game_ - clears all settings and locally saved results (reverts the game to out-of-the-box state);
 - _Import user levels_ - imports user-defined set of levels from external .zip file;
-- _Restore default levels_ - clears user-defined levels, as well imported as self-developed;
-- _High scores_ - display results saved for each level;
+- _Restore levels_ - clears user-defined levels, as well imported as self-developed;
+- _Level scores_ - display results saved for each level;
+- _Manage players_ - allows to delete a player or create a new one;
+- _Log me out_ - signs you out from the Hall of Fame cloud service;
 - _Close_ - closes the settings window.
 
 **Note:** the _Import user levels_ and _Restore default levels_ buttons will clear saved scores.
