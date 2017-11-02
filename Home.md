@@ -20,7 +20,7 @@ The menu button pressed while playing a level brings you back to the intro scree
 
 ## Settings window
 
-![Game settings](http://nwg.pl/eist/wiki/settings1.png)
+![Game settings](http://nwg.pl/eist/wiki/settings2.png)
 
 - _Exit game_ - closes the game;
 - _Board dimensions_ - switches the game board size Small / Medium (default) / Full screen. You'll have to start the game again. This also affects the [[Level editor|Level-editor]];
