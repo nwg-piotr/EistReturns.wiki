@@ -19,6 +19,8 @@ The level score depends on how many turns did Eist take to complete the level. T
 
 During the first run, the game will ask you to login to the Hall of Fame or create a new user account. By doing so, you'll be able to sync the game state between devices, and compare your results to other players.
 
+Please pay attention to the fact, that **the password recovery is impossible**. Since the the game is an open source project, it would be quite easy steal the players' email addresses database, so I decided not to store emails at all. You can create as many user accounts as you want, but you have to take care of your passwords yourself.
+
 ![First run](http://nwg.pl/eist/wiki/first_run.png)
 
 Pay attention to the _Details_ button at the bottom. Press it to check your detailed results compared to the others on the website.
