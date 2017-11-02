@@ -1,5 +1,6 @@
 * [[Home|]]
   * [[How to play|Home#how-to-play]]
+  * [[Online account|Home#online-account]]
   * [[Game controls|Home#game-controls]]
   * [[Settings window|Home#settings-window]]
 * [[Level editor|]]
