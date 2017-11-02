@@ -22,7 +22,7 @@ Pay attention to the _Details_ button at the bottom. Press it to check your deta
 
 ![Hall of Fame](http://nwg.pl/eist/wiki/hof.png)
 
-Browse others' scores here:
+Browse others' scores in the right block of the website:
 
 ![The game website](http://nwg.pl/eist/wiki/hof_online.png)
 
