@@ -1,3 +1,6 @@
+**Attention!** the features concerning the Hall of Fame cloud service are only available in the [beta-0.0.9-7 Windows version](https://github.com/nwg-piotr/EistReturns/raw/master/windows/eist-returns-beta-0.0.9-7.exe) 
+at the moment. Stable releases for both Windows and Linux coming soon.
+
 # Eist returns - arcade-puzzle game
 Carry Eist through the boards, placing arrows on his way to indicate the direction. Descent from the path will make him fall down. Before you touch the board, and put Eist in movement, plan the game carefully. You will have no time to think later.
 
