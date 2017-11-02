@@ -12,6 +12,12 @@ The level score depends on how many turns did Eist take to complete the level. T
 
 [Level 1 for beginners (YouTube)](https://www.youtube.com/watch?v=UICfGfGTH0Y)
 
+## Online account
+
+During the first run, the game will ask you to login to the Hall of Fame or create a new user account. By doing so, you'll be able to sync the game state between devices, and compare your results to other players.
+
+![First run](http://nwg.pl/eist/wiki/first_run.png)
+
 ## Game controls
 
 ![Game objects](http://nwg.pl/eist/wiki/game_controls.png)
