@@ -18,6 +18,10 @@ During the first run, the game will ask you to login to the Hall of Fame or crea
 
 ![First run](http://nwg.pl/eist/wiki/first_run.png)
 
+Pay attention to the _Details_ button on the bottom. Press it to check your detailed results compared to the others on the website.
+
+![Hall of Fame](http://nwg.pl/eist/wiki/first_run.png)
+
 ## Game controls
 
 ![Game objects](http://nwg.pl/eist/wiki/game_controls.png)
