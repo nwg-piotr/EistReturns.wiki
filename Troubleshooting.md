@@ -16,3 +16,18 @@ One way or another, if you've got an Nvidia/Optimus laptop, you probably need to
     Comment=Arcade-puzzle game
     Icon=/usr/share/eist-returns/eist-returns.png
     Name=Eist returns
+
+If you'd prefer to make sure you use the proper graphics, instead of editing the `.desktop` activator, open the `/usr/bin/eist-returns` file:
+
+    sudo nano /usr/bin/eist-returns
+
+and change its content to:
+
+    #!/bin/sh
+    exec optirun /usr/bin/java -jar -Dprism.verbose=true '/usr/share/java/eist-returns/eist-returns.jar' "$@"
+
+Run the game from the terminal, by entering `eist-returns`, and check the output. Search the `Graphics Vendor` phrase.
+
+    Graphics Vendor: NVIDIA Corporation
+    Renderer: GeForce 930M/PCIe/SSE2
+    Version: 4.6.0 NVIDIA 387.22
