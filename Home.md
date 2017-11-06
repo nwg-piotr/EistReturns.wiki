@@ -38,7 +38,7 @@ Browse others' scores in the right block of the website:
 
 ## Game controls
 
-![Game objects](http://nwg.pl/eist/wiki/game_controls.png)
+![Game objects](http://nwg.pl/eist/wiki/controls.png)
 
 The menu button pressed while playing a level brings you back to the intro screen. Press again to open the...
 
