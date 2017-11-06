@@ -1,5 +1,5 @@
 # Eist returns - arcade-puzzle game
-Carry Eist through the boards, placing arrows on his way to indicate the direction. Descent from the path will make him fall down. Before you touch the board, and put Eist in movement, plan the game carefully. You will have no time to think later.
+Carry Eist through 40 boards, placing arrows on his way to indicate the direction. Descent from the path will make him fall down. Before you touch the board, and put Eist in movement, plan the game carefully. You will have no time to think later.
 
 ![Level 11](http://nwg.pl/eist/wiki/l11c.png)
 
