@@ -1,5 +1,3 @@
-**Attention!** the features concerning the Hall of Fame cloud service are only available in the [Windows release](https://github.com/nwg-piotr/EistReturns/tree/master/windows) at the moment. AUR package update coming soon.
-
 # Eist returns - arcade-puzzle game
 Carry Eist through the boards, placing arrows on his way to indicate the direction. Descent from the path will make him fall down. Before you touch the board, and put Eist in movement, plan the game carefully. You will have no time to think later.
 
