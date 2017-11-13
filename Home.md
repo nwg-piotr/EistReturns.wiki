@@ -40,6 +40,8 @@ Browse others' scores in the right block of the website:
 
 ![The game website](http://nwg.pl/eist/wiki/hof_online.png)
 
+**Note:** the Android version has its own scoring rules, and is not (yet?) integrated with the Hall of Fame cloud service. It uses the Play Games service instead.
+
 ## Game controls
 
 ![Game objects](http://nwg.pl/eist/wiki/controls.png)
