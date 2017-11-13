@@ -1,6 +1,6 @@
 * [[Home|]]
   * [[How to play|Home#how-to-play]]
-  * [[Online account|Home#cloud-sync-and-privacy]]
+  * [[Cloud sync and privacy|Home#cloud-sync-and-privacy]]
   * [[Game controls|Home#game-controls]]
   * [[Settings window|Home#settings-window]]
 * [[Level editor|]]
