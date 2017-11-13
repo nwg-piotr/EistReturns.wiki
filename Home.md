@@ -12,13 +12,19 @@ The level score depends on how many turns did Eist take to complete the level. T
 
 [Level 1 for beginners (YouTube)](https://www.youtube.com/watch?v=UICfGfGTH0Y)
 
-## Online account
+## Cloud sync and privacy
 
-During the first run, the game will ask you to login to the Hall of Fame or create a new user account. By doing so, you'll be able to sync the game state between devices, and compare your results to other players.
+During the first run, the game will ask you to login to the Hall of Fame or create a new user account. By doing so, you'll be able to sync the game state between devices, and compare your results to other players. The game only stores:
+
+- player name;
+- player password;
+- last access time;
+- highest level achieved;
+- turns taken on each completed level.
 
 ### You can not recover lost passwords!
 
-**Remember: the password recovery is impossible**. Since the game is an open source project, it would be quite easy to steal the players' emails database, so I decided not to store them at all. You can create as many user accounts as you want, but you have to care of passwords on your own.
+**Remember: the password recovery is impossible**. Since the game is an open source project, it would be quite easy to steal the players' email database. That's why we do not store them at all. You can create as many user accounts as you want, but you have to care of passwords on your own.
 
 ![First run](http://nwg.pl/eist/wiki/first_run.png)
 
